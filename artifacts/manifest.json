@@ -1,0 +1,46 @@
+{
+  "action_ref": "40c194fe9d4ad496fd01ccb888b6c900fa4131940e38513158e9cbf0cbefaf64",
+  "anchor_chain": "Base mainnet (chainId 8453)",
+  "anchor_ref_bytes32": "0x40c194fe9d4ad496fd01ccb888b6c900fa4131940e38513158e9cbf0cbefaf64",
+  "anchor_registry": "0x49fEcA52bC634a9Ab773226D16619deC547794aa",
+  "envelope": {
+    "action_ref": "40c194fe9d4ad496fd01ccb888b6c900fa4131940e38513158e9cbf0cbefaf64",
+    "capability": "api.eth_send_transaction",
+    "generated_at_utc": "2026-07-17T22:00:00.000Z",
+    "hash_algo": "sha256",
+    "packet_version": "1.0",
+    "params_digest": "aabff02e4fdc74ab099083fabb980d6f37441d073febba49b1d85dde83f1b294",
+    "preimage": {
+      "action_type": "turnkey.api.eth_send_transaction",
+      "agent_id": "worked-example.turnkey-action-ref-anchor",
+      "scope": "turnkey:api:submit:eth_send_transaction:caip2:eip155:8453",
+      "timestamp": "2026-07-17T22:00:00.000Z"
+    },
+    "preimage_format": "jcs-rfc8785-v1",
+    "result_digest": "c0a478d737a257c3e8385ee3919414811c1641d1fc09a8dda6eb93948ddb5130"
+  },
+  "fixture_id": "turnkey-eth-send-transaction-worked-example",
+  "jcs_payload": "{\"action_type\":\"turnkey.api.eth_send_transaction\",\"agent_id\":\"worked-example.turnkey-action-ref-anchor\",\"scope\":\"turnkey:api:submit:eth_send_transaction:caip2:eip155:8453\",\"timestamp\":\"2026-07-17T22:00:00.000Z\"}",
+  "params": {
+    "caip2": "eip155:8453",
+    "endpoint": "POST /public/v1/submit/eth_send_transaction",
+    "from": "0x000000000000000000000000000000dEaDbEEF",
+    "sponsor": true,
+    "to": "0x00000000000000000000000000000000BEEFEE",
+    "value": "1000000000000000"
+  },
+  "preimage": {
+    "action_type": "turnkey.api.eth_send_transaction",
+    "agent_id": "worked-example.turnkey-action-ref-anchor",
+    "scope": "turnkey:api:submit:eth_send_transaction:caip2:eip155:8453",
+    "timestamp": "2026-07-17T22:00:00.000Z"
+  },
+  "provenance": "Synthetic worked example. Request/result shapes modeled on tkhq/turnkey-agent-skills' own public source (skills/signing-transactions/SKILL.md + references/evm-examples.md): POST /public/v1/submit/eth_send_transaction (from, to, caip2, sponsor, value) and the documented poll response for a completed send (status: 'INCLUDED', extract eth.txHash). NOT captured from a running agent session, a live Turnkey organization, or any broadcast transaction on any chain. The from/to addresses and eth.txHash are synthetic placeholders. No claim that Turnkey or turnkey-agent-skills emits action_ref today, and no claim of integration, adoption, or endorsement by Turnkey.",
+  "result": {
+    "eth": {
+      "txHash": "0x00000000000000000000000000000000000000000000000000000000dEaDbEEF"
+    },
+    "status": "INCLUDED"
+  },
+  "spec": "action-ref-v1 (argentum-core, docs/spec/action-ref.md)"
+}
